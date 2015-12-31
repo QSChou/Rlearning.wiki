@@ -4,6 +4,7 @@
 (3) model fitting 
 
 The script gets 4 regression model by Linear, Quadratic, Cubic & Quartic according the problem extracted from the text book (Probability & Statistics for Engineers & Scientists 9th Edition p451).
+[Script Source](Rlearning/regressionModelPractice)
 ([Script download](https://github.com/QSChou/Rlearning/blob/master/regressionModelPoly)
 ##### Problem:
 ######12.10 The following data are given:
