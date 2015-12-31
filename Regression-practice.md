@@ -3,7 +3,7 @@
 (2) use matrices to model & get coefficient step by step  
 (3) Compare the coefficient with the result by lm() function    
 
-The script gets 4 regression model by Linear, Quadratic, Cubic & Quartic according the problem extracted from the text book (Probability & Statistics for Engineers & Scientists 9th Edition p451).  
+The script gets 4 regression model by Linear, Quadratic, Cubic & Quartic according to the problem extracted from the text book (Probability & Statistics for Engineers & Scientists 9th Edition p451).  
 [R script source](https://github.com/QSChou/Rlearning/blob/master/regressionModelPractice)
 
 ##### Problem:
