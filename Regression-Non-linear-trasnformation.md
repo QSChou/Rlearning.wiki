@@ -1,10 +1,10 @@
 ##### Practice Goal:
-(1) Matrices manipulation: summation, product, inverse
-(2) regression model & coefficient
-(3) model fitting 
+(1) Matrices manipulation: summation, product, inverse  
+(2) regression model & coefficient  
+(3) model fitting   
 
-The script gets 4 regression model by Linear, Quadratic, Cubic & Quartic according the problem extracted from the text book (Probability & Statistics for Engineers & Scientists 9th Edition p451).
-[script source](https://github.com/QSChou/Rlearning/blob/master/regressionModelPractice)
+The script gets 4 regression model by Linear, Quadratic, Cubic & Quartic according the problem extracted from the text book (Probability & Statistics for Engineers & Scientists 9th Edition p451).  
+[R script source](https://github.com/QSChou/Rlearning/blob/master/regressionModelPractice)
 
 ##### Problem:
 ######12.10 The following data are given:
@@ -13,7 +13,10 @@ The script gets 4 regression model by Linear, Quadratic, Cubic & Quartic accordi
 ###### (a) Fit the cubic model μY |x = β0 +β1x+β2x^2 +β3x^3.
 ###### (b) Predict Y when x = 2.
 
-The cubic model is transformed to Z space   
+
+Started with quartic model Z4=∅(x,x^2,x^3,x^4) and reduce to cubic then quadratic and one single variable.
+The quartic model is transformed to Z space with 4 variables: x1, x2, x3, x4; x0 is the constant.  
+XY is used for plotting.  
 ####### Input the data
 `y <- c(1,4,5,3,2,3,4);`
 `x0 <- c(1,1,1,1,1,1,1);`
