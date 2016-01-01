@@ -10,7 +10,7 @@ e = y - ŷ
 Both the sum and the mean of the residuals are equal to zero. That is, Σ e = 0 and e = 0.
 
 Test (1) validate the sum & the mean of the residuals are equal to zero.  
-`# Use the iris data to validate the residuals; 
+`# Use the iris data to validate the residuals;   
 attach(iris);
 fit1 <- lm(Sepal.Length~Sepal.Width) ;
 par(mfrow=c(2,1));
