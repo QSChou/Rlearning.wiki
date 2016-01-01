@@ -10,13 +10,13 @@ e = y - ŷ
 Both the sum and the mean of the residuals are equal to zero. That is, Σ e = 0 and e = 0.
 
 Test (1) validate the sum & the mean of the residuals are equal to zero.  
-`# Use the iris data to validate the residuals;
+# Use the iris data to validate the residuals;
      
-attach(iris);
-fit1 <- lm(Sepal.Length~Sepal.Width) ;
-par(mfrow=c(2,1));
-plot(Sepal.Width,Sepal.Length);
-curve(fit1$coefficients[1]+fit1$coefficients[2]*x,2,5,col="blue",add=TRUE);
-plot(fit1$residuals,col="RED");
-curve(x*mean(fit1$residuals),add=TRUE,col="blue");
-curve(x*sum(fit1$residuals),add=TRUE,col="yellow")`;
+`attach(iris);`
+`fit1 <- lm(Sepal.Length~Sepal.Width) ;`
+`par(mfrow=c(2,1));`
+`plot(Sepal.Width,Sepal.Length);`
+`curve(fit1$coefficients[1]+fit1$coefficients[2]*x,2,5,col="blue",add=TRUE);`
+`plot(fit1$residuals,col="RED");`
+`curve(x*mean(fit1$residuals),add=TRUE,col="blue");`
+`curve(x*sum(fit1$residuals),add=TRUE,col="yellow");`
