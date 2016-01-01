@@ -12,3 +12,13 @@ Model                   y = Xβ + e
 If the matrix A is nonsingular, we can write the solution for the regression
 coefficients as
                        b = A^−1g = (X'X)^−1X'y
+
+
+*NON–SINGULAR MATRICES
+DEFINITION. (Non–singular matrix) An n × n
+A is called non–singular or invertible if there
+exists an n × n matrix B such that
+AB = In = BA.
+Any matrix B with the above property is
+called an inverse of A. If A does not have an
+inverse, A is called singular.
