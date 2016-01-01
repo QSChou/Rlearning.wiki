@@ -12,7 +12,7 @@ Both the sum and the mean of the residuals are equal to zero. That is, Σ e = 0 
 Test (1) validate the sum & the mean of the residuals are equal to zero.  
 #### Use the iris data to validate the residuals;
      
-`attach(iris);`
+`attach(iris);`  
  take 'Sepal.Length' as Y, 'Sepal.Width' as X 
 `fit1 <- lm(Sepal.Length~Sepal.Width) ;`  
 Place regression plot and residuals plot in the same frame.  
