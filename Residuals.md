@@ -13,7 +13,7 @@ Test (1) validate the sum & the mean of the residuals are equal to zero.
 #### Use the iris data to validate the residuals;
      
 `attach(iris);`  
- take 'Sepal.Length' as Y, 'Sepal.Width' as X 
+ take 'Sepal.Length' as Y, 'Sepal.Width' as X;  
 `fit1 <- lm(Sepal.Length~Sepal.Width) ;`  
 Place regression plot and residuals plot in the same frame.  
 `par(mfrow=c(2,1));`  
