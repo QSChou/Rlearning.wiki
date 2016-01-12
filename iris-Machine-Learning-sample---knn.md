@@ -1,3 +1,5 @@
+#### Package calss - knn nearest neighbor iris sample
+
 `###### Below example use the iris data and knn to do classification`
 `###### Author: QS Chou Version 0.1 Date: 2016/01/12`
 `###### Although normaliztion is not required in the iris data set, below code still includes the normalization step for learning purpose`  
