@@ -1,4 +1,5 @@
 ###Normalization
+[Source](http://blog.datacamp.com/machine-learning-in-r/)  
 As a part of your data preparation, you might need to normalize your data so that its consistent. For this introductory tutorial, just remember that normalization makes it easier for the KNN algorithm to learn. There are two types of normalization:
 
 example normalization is the adjustment of each example individually,
@@ -19,3 +20,10 @@ return (num/denom)
 You can then use this argument in another command, where you put the results of the normalization in a data frame through as.data.frame() after the function lapply() returns a list of the same length as the data set that you give in. Each element of that list is the result of the application of the normalize argument to the data set that served as input:  
 `YourNormalizedDataSet <- as.data.frame(lapply(YourDataSet, normalize))`
 
+For the Iris dataset, you would have applied the normalize argument on the four numerical attributes of the Iris data set (Sepal.Length, Sepal.Width, Petal.Length, Petal.Width) and put the results in a data frame:
+
+`iris_norm <- as.data.frame(lapply(iris[1:4], normalize))`
+
+To more thoroughly illustrate the effect of normalization on the data set, compare the following result to the summary of the Iris data set that was given in step two:  
+
+`summary(iris_norm)`
