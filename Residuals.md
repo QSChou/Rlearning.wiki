@@ -1,4 +1,4 @@
-Residuals
+#### Residuals
 
 Because a linear regression model is not always appropriate for the data, you should assess the appropriateness of the model by defining residuals and examining residual plots.
 
