@@ -1,5 +1,5 @@
 ### Plot
-#### 'par'; used for parting the window for plot to show
+#### 'par'; used on parting the window for plot to show
 `par(mfrow=c(1,1))`
 
 ##### Error in plot.new() : figure margins too large
