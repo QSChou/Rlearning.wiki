@@ -6,7 +6,7 @@ Reference
 
 #### Long to wide or wide to long
 
-##### 如何將直列轉成橫列; 或者將橫列轉成直烈
+##### 如何將直列轉成橫列; 或者將橫列轉成直列~
 
  use the reshape function of the state package to do the transformation
 
