@@ -11,8 +11,7 @@ Reference
  use the reshape function of the state package to do the transformation
 
 `library(stats)`  
-`edctblwide <- reshape(edctblm, v.names = "CURRENTPERM_GB", idvar = "TableName", 3
-", direction = "wide")`  
+
 
 
 
