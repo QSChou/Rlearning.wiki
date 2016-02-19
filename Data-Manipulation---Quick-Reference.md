@@ -17,7 +17,8 @@
             3 all = 
                          
 ##### Update & Insert
-
+     Update Value with rule:
+     R example: dt$NewCol <- sapply(dt$RuleCol,FUN = function(RuleCol) tranFun(RuleCol) )
 ##### Schema Change
 
 
