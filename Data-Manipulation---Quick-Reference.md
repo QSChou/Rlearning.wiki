@@ -14,7 +14,7 @@
      R -> merge(x,y,by.x= "x's join key", by.y="y's join key", all = "cases")
      cases: 1 all = TRUE
             2 all = FALSE
-            3 all = 
+            3 all.x = TRUE; left join
                          
 ##### Update & Insert
      Update Value with rule:
