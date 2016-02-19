@@ -1,5 +1,22 @@
 
 
+#### SQL & R 
+
+##### Query
+      where conditions
+     SQL-> 'in'   R -> %in%
+     example: 
+     SQL -> '='   R -> '=='
+     example: 
+     SQL -> 'like' R -> 
+  
+                         
+##### Update & Insert
+
+##### Schema Change
+
+
+
 Reference
 [15 easy solution for data frame in R](https://www.datacamp.com/community/tutorials/15-easy-solutions-data-frame-problems-r)
 
