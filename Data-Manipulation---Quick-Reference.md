@@ -3,13 +3,18 @@
 #### SQL & R 
 
 ##### Query
-      where conditions
+     where conditions
      SQL-> 'in'   R -> %in%
      example: 
      SQL -> '='   R -> '=='
      example: 
      SQL -> 'like' R -> 
-  
+     join 
+     SQL -> inner join, outer join, left join
+     R -> merge(x,y,by.x= "x's join key", by.y="y's join key", all = "cases")
+     cases: 1 all = TRUE
+            2 all = FALSE
+            3 all = 
                          
 ##### Update & Insert
 
